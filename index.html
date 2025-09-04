@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VIRON – Moda Masculina</title>
+  <link rel="stylesheet" href="estilo.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Cabeçalho / Logo -->
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Voltar ao início">
+      <!-- Logomarca em SVG puro (sem imagem externa) -->
+      <svg class="brand-mark" viewBox="0 0 120 120" role="img" aria-label="Logomarca VIRON">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1f2937"/>
+            <stop offset="1" stop-color="#0b1220"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="120" height="120" rx="20" fill="url(#g)"/>
+        <path d="M28 85 L52 35 L60 35 L84 85 L74 85 L56 49 L38 85 Z" fill="#f5c518"/>
+        <circle cx="90" cy="30" r="8" fill="#f5c518"/>
+      </svg>
+      <span class="brand-text">VIRON</span>
+    </a>
+
+    <nav class="nav">
+      <a href="#home">Início</a>
+      <a href="#sobre">Apresentação</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#comunicacao">Comunicação</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <!-- Herói / Início -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <h1><marquee>Estilo que fala por você.</marquee></h1>
+      <p>Roupas masculinas modernas, confortáveis e versáteis para trabalho, lazer e ocasiões especiais.</p>
+      <a class="btn" href="#produtos">Ver Produtos</a>
+    </div>
+  </section>
+
+  <!-- Apresentação da empresa -->
+  <section id="sobre" class="section">
+    <div class="container two-col">
+      <div>
+        <h2>Empresa</h2>
+        <p>
+          A <strong>VIRON</strong> é uma loja de moda masculina focada em qualidade,
+          caimento e durabilidade. Trabalhamos com fornecedores nacionais e internacionais,
+          priorizando tecidos premium e modelagens atuais.
+        </p>
+        <ul class="bullets">
+          <li>Atendimento humanizado e consultoria de estilo.</li>
+          <li>Tamanhos do PP ao XG – inclusão e conforto.</li>
+          <li>Troca fácil em até 30 dias.</li>
+          <li>Envio para todo o Brasil.</li>
+        </ul>
+      </div>
+      <div class="card callout">
+        <h3>Nossa proposta</h3>
+        <p>Combinar design, preço justo e peças duráveis. Vista-se bem todos os dias sem complicação.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produtos (mín. 3 linhas, 4 produtos/linha) -->
+  <section id="produtos" class="section alt">
+    <div class="container">
+      <h2>Produtos</h2>
+      <p class="section-sub">Três linhas principais: <strong>Camisetas</strong>, <strong>Calças</strong> e <strong>Acessórios</strong>.</p>
+
+      <!-- Linha 1: Camisetas -->
+      <h3 class="linha-title">Linha: Camisetas</h3>
+      <div class="grid">
+        <!-- 1 -->
+        <article class="product">
+          <img alt="Camiseta Básica Algodão" src="imagens/c1.jfif">
+          <div class="product-info">
+            <h4>Camiseta Básica Algodão</h4>
+            <p>Malha 100% algodão, toque macio.</p>
+            <span class="price">R$ 69,90</span>
+          </div>
+        </article>
+        <!-- 2 -->
+        <article class="product">
+          <img alt="Camiseta Gola V Premium" src="imagens/c2.jfif">
+          <div class="product-info">
+            <h4>Camiseta Gola V Premium</h4>
+            <p>Algodão pima, caimento perfeito.</p>
+            <span class="price">R$ 99,90</span>
+          </div>
+        </article>
+        <!-- 3 -->
+        <article class="product">
+          <img alt="Camiseta Estampada Minimal" src="imagens/c3.jfif">
+          <div class="product-info">
+            <h4>Camiseta Estampada Minimal</h4>
+            <p>Estampa discreta e elegante.</p>
+            <span class="price">R$ 89,90</span>
+          </div>
+        </article>
+        <!-- 4 -->
+        <article class="product">
+          <img alt="Camiseta DryFit Treino" src="imagens/c4.jfif">
+          <div class="product-info">
+            <h4>Camiseta DryFit Treino</h4>
+            <p>Tecido tecnológico que respira.</p>
+            <span class="price">R$ 79,90</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Linha 2: Calças -->
+      <h3 class="linha-title">Linha: Calças</h3>
+      <div class="grid">
+        <article class="product">
+          <img alt="Calça Jeans Skinny" src="imagens/cc1.jfif">
+          <div class="product-info">
+            <h4>Calça Jeans Skinny</h4>
+            <p>Jeans com elastano, super confortável.</p>
+            <span class="price">R$ 149,90</span>
+          </div>
+        </article>
+        <article class="product">
+          <img alt="Calça Chino Slim" src="imagens/cc2.jfif">
+          <div class="product-info">
+            <h4>Calça Chino Slim</h4>
+            <p>Tecido leve e elegante para o dia a dia.</p>
+            <span class="price">R$ 159,90</span>
+          </div>
+        </article>
+        <article class="product">
+          <img alt="Calça Jogger Moletom" src="imagens/cc3.jfif">
+          <div class="product-info">
+            <h4>Calça Jogger Moletom</h4>
+            <p>Conforto máximo com estilo esportivo.</p>
+            <span class="price">R$ 129,90</span>
+          </div>
+        </article>
+        <article class="product">
+          <img alt="Calça Social Classic" src="imagens/cc4.jfif">
+          <div class="product-info">
+            <h4>Calça Social Classic</h4>
+            <p>Perfeita para ocasiões formais.</p>
+            <span class="price">R$ 189,90</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Linha 3: Acessórios -->
+      <h3 class="linha-title">Linha: Acessórios</h3>
+      <div class="grid">
+        <article class="product">
+          <img alt="Cinto Couro Liso" src="imagens/cinto1.jfif">
+          <div class="product-info">
+            <h4>Cinto Couro Liso</h4>
+            <p>Fivela metálica escovada.</p>
+            <span class="price">R$ 79,90</span>
+          </div>
+        </article>
+        <article class="product">
+          <img alt="Carteira Slim Couro" src="imagens/carteira1.jfif">
+          <div class="product-info">
+            <h4>Carteira Slim Couro</h4>
+            <p>Compacta, cabe no bolso frontal.</p>
+            <span class="price">R$ 89,90</span>
+          </div>
+        </article>
+        <article class="product">
+          <img alt="Boné Trucker Classic" src="imagens/bone.jfif">
+          <div class="product-info">
+            <h4>Boné Trucker Classic</h4>
+            <p>Tela traseira e ajuste snapback.</p>
+            <span class="price">R$ 69,90</span>
+          </div>
+        </article>
+        <article class="product">
+          <img alt="Relógio Minimal Inox" src="imagens/relogio.jfif">
+          <div class="product-info">
+            <h4>Relógio Minimal Inox</h4>
+            <p>Design clean e pulseira em aço.</p>
+            <span class="price">R$ 299,90</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Linha de comunicação -->
+  <section id="comunicacao" class="section">
+    <div class="container two-col">
+      <div>
+        <h2>Linha de comunicação</h2>
+        <p>Fale com a gente pelos canais oficiais. Respondemos rápido!</p>
+        <ul class="contacts">
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/5599999999999" target="_blank" rel="noopener">+55 99 99999-9999</a></li>
+          <li><strong>E-mail:</strong> <a href="mailto:contato@viron.com.br">contato@viron.com.br</a></li>
+          <li><strong>Instagram:</strong> <a href="https://instagram.com/viron.moda" target="_blank" rel="noopener">@viron.moda</a></li>
+          <li><strong>Endereço:</strong> Av. Centro, 100001 Januária /MG</li>
+        </ul>
+      </div>
+
+      <form class="card form" action="#" method="post" onsubmit="return false" aria-labelledby="form-title">
+        <h3 id="form-title">Envie uma mensagem</h3>
+        <label>Nome
+          <input type="text" name="nome" placeholder="Seu nome" required>
+        </label>
+        <label>E-mail
+          <input type="email" name="email" placeholder="seu@email.com" required>
+        </label>
+        <label>Assunto
+          <input type="text" name="assunto" placeholder="Como podemos ajudar?">
+        </label>
+        <label>Mensagem
+          <textarea name="mensagem" rows="4" placeholder="Escreva sua mensagem"></textarea>
+        </label>
+        <button class="btn" type="submit">Enviar</button>
+    
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section alt">
+    <div class="container">
+      <h2>FAQ – Perguntas Frequentes</h2>
+
+      <details class="faq">
+        <summary>Quais são as formas de pagamento?</summary>
+        <p>Cartão de crédito (até 6x), PIX e boleto bancário.</p>
+      </details>
+
+      <details class="faq">
+        <summary>Como funcionam trocas e devoluções?</summary>
+        <p>Você tem até 30 dias após o recebimento. A peça deve estar sem uso e com etiqueta.</p>
+      </details>
+
+      <details class="faq">
+        <summary>Fazem envio para todo o Brasil?</summary>
+        <p>Sim! Enviamos por transportadora ou Correios com rastreio.</p>
+      </details>
+
+      <details class="faq">
+        <summary>Como escolher o tamanho ideal?</summary>
+        <p>Consulte a nossa tabela de medidas na página do produto ou chame no WhatsApp para ajuda.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="mini-brand">
+        <span class="brand-text">VIRON</span>
+        <span class="dot"></span>
+      </div>
+      <p> 2025 VIRON Moda Masculina · Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
